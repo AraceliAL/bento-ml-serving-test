@@ -1,0 +1,47 @@
+syntax: glob
+*.pyc
+*.pyo
+*.pyd
+.idea
+
+# C extensions
+*.so
+
+# Packages
+*.egg
+*.egg-info
+dist
+build
+eggs
+parts
+bin
+var
+sdist
+develop-eggs
+.installed.cfg
+.cache
+.eggs
+
+__pycache__
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage reports
+.coverage
+coverage.xml
+htmlcov
+flake-report/
+testreport.xml
+testreport.html
+.tox
+assets
+
+# Plumber pipeline
+vertex_compiled_pipeline.json
+
+# Virtual environment folder
+venv
+
+# MacOs File
+.DS_Store
