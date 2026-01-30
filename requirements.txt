@@ -1,1 +1,6 @@
 # dependencies of the project
+bentoml==1.4.33
+scikit-learn
+pandas
+numpy
+joblib
