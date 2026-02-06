@@ -15,12 +15,13 @@ class VariableInput(BaseModel):
     petal_width_cm: float = 0.2
 
 # load scaler
-model = joblib.load("/Users/araceli.aznar/ds-repos/testing/edo-ds-ml-lib-araceli-serving/model/model.joblib")
-# Save it to BentoML
-bentoml.sklearn.save_model("araceli_model", model)
-model = bentoml.sklearn.get("araceli_model:latest")
+model = joblib.load("/Users/araceli.aznar.luque/Documents/respositories/bento-ml-serving-test/model/model.joblib")
 
-@bentoml.service(name="araceli_serving", traffic={"timeout": 60})
+# Save it to BentoML
+bentoml.sklearn.save_model("serving_model", model)
+model = bentoml.sklearn.get("serving_model:latest")
+
+@bentoml.service(name="serving_model", traffic={"timeout": 60})
 class ModelService:
     def __init__(self):
         self.model_object = model.load_model()
